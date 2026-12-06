@@ -15,6 +15,7 @@ import {
   Code2,
 } from 'lucide-react';
 import { useTelemetry } from '../context/TelemetryContext';
+import { API_BASE } from '../utils/api';
 
 const SIMULATED_NETWORKS = [
   { ssid: 'Campus-IoT-2.4G', rssi: -48, security: 'WPA2-PSK' },
@@ -106,7 +107,7 @@ export function DeviceConfigPage() {
     }, 2000);
   };
 
-  const apiBase = import.meta.env.VITE_API_URL || 'http://localhost:4000';
+  const apiBase = API_BASE;
   const firmwareSnippet = `// Paste into firmware/SmartSniffer_ESP8266/SmartSniffer_ESP8266.ino
 const char* TELEMETRY_URL  = "${apiBase}/api/telemetry";
 const char* DEVICE_ID      = "${activeDevice.deviceId}";

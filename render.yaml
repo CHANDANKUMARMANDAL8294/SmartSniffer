@@ -33,5 +33,3 @@ services:
           type: web
           name: smartsniffer-backend
           property: host
-      - key: VITE_WS_URL
-        value: wss://smartsniffer-backend.onrender.com/ws

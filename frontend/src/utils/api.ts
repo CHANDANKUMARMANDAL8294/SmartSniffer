@@ -1,5 +1,7 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:4000';
-export const WS_BASE = import.meta.env.VITE_WS_URL || 'ws://localhost:4000/ws';
+const rawApi = (import.meta.env.VITE_API_URL || 'http://localhost:4000').replace(/\/+$/, '');
+export const API_BASE = rawApi.startsWith('http') ? rawApi : `https://${rawApi}`;
+export const WS_BASE =
+  import.meta.env.VITE_WS_URL || `${API_BASE.replace(/^http/, 'ws')}/ws`;
 
 export async function apiFetch<T>(
   path: string,
