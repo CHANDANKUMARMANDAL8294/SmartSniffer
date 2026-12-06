@@ -1,0 +1,18 @@
+{
+  "name": "SmartSniffer 2.0 — LPG Emergency Guard",
+  "short_name": "SmartSniffer",
+  "description": "IoT LPG Gas Leakage Detection, 3D Circuit Twin, and Emergency Response System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040812",
+  "theme_color": "#040812",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
